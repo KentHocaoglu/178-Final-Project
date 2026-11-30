@@ -1,0 +1,16 @@
+# Dataset (downloaded automatically by torchvision)
+data/
+
+# Saved model weights
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
